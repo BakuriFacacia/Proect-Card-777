@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locations in Tbilisi - Cuisine de Solène</title>
+    <link rel="stylesheet" href="./Locations.css">
+</head>
+<body>
+
+    <div class="page1">
+
+        <header class="header">
+            <div class="bakuri">
+                <div class="skami">
+                    <a href="../Site.html" class="logo">Cuisine de Solène</a>
+                </div>
+
+                <button class="burger-btn" type="button" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <nav class="nivti">
+                    <a href="./Page2/Locations.html">MAPS</a>
+                    <a href="../Home.html">HOME</a>
+                    <a href="../About.html">ABOUT</a>
+                    <a href="../Menus.html">MENUS</a>
+                    <a href="../Contact.Html">CONTACT</a>
+                </nav>
+
+                <div class="burger">
+                    <a href="./Contact.Html" class="knopka1">Inquire Now</a>
+                </div>
+            </div>
+        </header>
+
+        <section class="box1">
+            <div class="divka1">
+                <h1>Our Restaurants<br>in Tbilisi</h1>
+                <p class="monitor">Visit Cuisine de Solène across key neighborhoods of Tbilisi and find each branch on Google Maps.</p>
+            </div>
+
+            <div class="box2">
+                <div class="minitor1">
+                    <div class="card1">
+                        <h2>Vake Branch</h2>
+                        <p class="address">42 Ilia Chavchavadze Ave, Tbilisi</p>
+                        <p class="hours">Daily: 10:00 – 23:00</p>
+                        <p class="desc">Main dining room with seasonal tasting dishes, wine pairing, and quiet garden seating.</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=42+Ilia+Chavchavadze+Ave+Tbilisi" target="_blank" rel="noopener noreferrer" class="knopka2">Open in Google Maps</a>
+                    </div>
+
+                    <div class="card2">
+                        <h2>Old Tbilisi</h2>
+                        <p class="address">18 Shota Rustaveli Ave, Tbilisi</p>
+                        <p class="hours">Daily: 12:00 – 00:00</p>
+                        <p class="desc">Evening lounge and private dinner space in the historic center of the city.</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=18+Shota+Rustaveli+Ave+Tbilisi" target="_blank" rel="noopener noreferrer" class="knopka2">Open in Google Maps</a>
+                    </div>
+
+                    <div class="card3">
+                        <h2>Saburtalo Branch</h2>
+                        <p class="address">25 Vazha-Pshavela Ave, Tbilisi</p>
+                        <p class="hours">Mon–Sat: 09:00 – 22:00</p>
+                        <p class="desc">Morning bakery, coffee bar, and everyday lunch menu close to metro and main avenues.</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=25+Vazha-Pshavela+Ave+Tbilisi" target="_blank" rel="noopener noreferrer" class="knopka2">Open in Google Maps</a>
+                    </div>
+                </div>
+
+                <div class="divka2">
+                    <iframe
+                        class="map-frame"
+                        src="https://maps.google.com/maps?q=Tbilisi%2C%20Georgia&t=&z=12&ie=UTF8&iwloc=&output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Tbilisi Restaurants Map">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="bakuri">
+                <div class="skami">
+                    <p>123-456-7890</p>
+                    <p>info@mysite.com</p>
+                </div>
+
+                <div class="nivti">
+                    <a href="../Home.html">HOME</a>
+                    <a href="../About.html">ABOUT</a>
+                    <a href="../Menus.html">MENUS</a>
+                    <a href="../Contact.Html">CONTACT</a>
+                </div>
+
+                <div class="burger">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Accessibility Statement</a>
+                </div>
+            </div>
+
+            <div class="box2">
+                <div class="logo-big">Cuisine de Solène</div>
+                <div class="copy">© 2026 by Cuisine de Solène</div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        const burgerBtn = document.querySelector(".burger-btn");
+        const headerBakuri = document.querySelector(".header .bakuri");
+
+        burgerBtn.addEventListener("click", function () {
+            burgerBtn.classList.toggle("active");
+            headerBakuri.classList.toggle("menu-open");
+        });
+    </script>
+</body>
+</html>
